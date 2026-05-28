@@ -1,1 +1,0 @@
-{"rustc":7391244139949475044,"features":"[]","declared_features":"[\"defmt-03\"]","target":10543535235496234955,"profile":8889149410476752835,"path":16862173499874943242,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"debug/.fingerprint/embedded-hal-f1568bae07d6720d/dep-lib-embedded_hal","checksum":false}}],"rustflags":[],"config":2069994364910194474,"compile_kind":0}

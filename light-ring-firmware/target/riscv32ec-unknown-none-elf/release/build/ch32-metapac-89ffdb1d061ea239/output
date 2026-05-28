@@ -1,5 +1,0 @@
-cargo:rustc-link-search=/home/ente/.cargo/git/checkouts/ch32-metapac-661be865fa5a3137/23d6672/src/chips/ch32v003f4u6
-cargo:rustc-link-search=/home/ente/.cargo/git/checkouts/ch32-metapac-661be865fa5a3137/23d6672/src/chips/ch32v003f4u6/memory_x/
-cargo:rustc-env=CH32_METAPAC_PAC_PATH=chips/ch32v003f4u6/pac.rs
-cargo:rustc-env=CH32_METAPAC_METADATA_PATH=chips/ch32v003f4u6/metadata.rs
-cargo:rerun-if-changed=build.rs

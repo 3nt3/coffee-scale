@@ -1,1 +1,0 @@
-/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/release/gpio_ws2812: /home/ente/src/3nt3/coffee-scale/light-ring-firmware/build.rs /home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/bin/gpio_ws2812.rs /home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/lib.rs

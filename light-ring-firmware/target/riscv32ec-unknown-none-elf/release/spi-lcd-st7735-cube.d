@@ -1,1 +1,0 @@
-/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/release/spi-lcd-st7735-cube: /home/ente/src/3nt3/coffee-scale/light-ring-firmware/build.rs /home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/bin/spi-lcd-st7735-cube.rs /home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/lib.rs

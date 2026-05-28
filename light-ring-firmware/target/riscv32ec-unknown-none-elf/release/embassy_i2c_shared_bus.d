@@ -1,1 +1,0 @@
-/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/release/embassy_i2c_shared_bus: /home/ente/src/3nt3/coffee-scale/light-ring-firmware/build.rs /home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/bin/embassy_i2c_shared_bus.rs /home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/lib.rs
