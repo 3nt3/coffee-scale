@@ -1936,6 +1936,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "I2C socket"
+		(exclude_from_sim no)
+		(at 70.866 67.818 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bcfdf43a-736e-4591-b4af-55a64109443a")
+	)
+	(text "Debug port"
+		(exclude_from_sim no)
+		(at 170.688 70.104 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ccb141e7-4cce-45cf-ad7f-fdfeec05b33b")
+	)
 	(junction
 		(at 81.28 102.87)
 		(diameter 0)

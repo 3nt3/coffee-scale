@@ -1,0 +1,1 @@
+/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/release/exti: /home/ente/src/3nt3/coffee-scale/light-ring-firmware/build.rs /home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/bin/exti.rs /home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/lib.rs

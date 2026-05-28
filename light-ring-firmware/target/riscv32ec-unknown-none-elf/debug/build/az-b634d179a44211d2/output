@@ -1,0 +1,6 @@
+$ mkdir -p "/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/debug/build/az-b634d179a44211d2/out/try_track_caller"
+$ cd "/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/debug/build/az-b634d179a44211d2/out/try_track_caller"
+$ printf '%s' "// try_tra"... > "/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/debug/build/az-b634d179a44211d2/out/try_track_caller/try_track_caller.rs"
+$ cd "/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/debug/build/az-b634d179a44211d2/out/try_track_caller" && "rustc" "try_track_caller.rs" "--emit=dep-info,metadata" >& /dev/null
+cargo:rustc-cfg=track_caller
+$ rm -r "/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/debug/build/az-b634d179a44211d2/out/try_track_caller"

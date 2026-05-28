@@ -1,0 +1,1 @@
+/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/release/embassy_blinky: /home/ente/src/3nt3/coffee-scale/light-ring-firmware/build.rs /home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/bin/embassy_blinky.rs /home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/lib.rs

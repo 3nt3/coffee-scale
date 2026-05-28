@@ -1,0 +1,8 @@
+/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/debug/deps/embassy_time_queue_utils-482720d58e3fbc8e.d: /home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/lib.rs /home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/queue_generic.rs /home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/queue_integrated.rs /home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/../README.md
+
+/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/debug/deps/libembassy_time_queue_utils-482720d58e3fbc8e.rmeta: /home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/lib.rs /home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/queue_generic.rs /home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/queue_integrated.rs /home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/../README.md
+
+/home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/lib.rs:
+/home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/queue_generic.rs:
+/home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/queue_integrated.rs:
+/home/ente/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/embassy-time-queue-utils-0.3.2/src/../README.md:

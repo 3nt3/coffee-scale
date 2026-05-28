@@ -1,0 +1,53 @@
+warning: unused config key `unstable.json-target-spec` in `/home/ente/src/3nt3/coffee-scale/light-ring-firmware/.cargo/config.toml`
+   0.082705195s  INFO prepare_target{force=false package_id=light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware) target="light-ring-firmware"}: cargo::core::compiler::fingerprint: stale: changed "/home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/main.rs"
+   0.082718119s  INFO prepare_target{force=false package_id=light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware) target="light-ring-firmware"}: cargo::core::compiler::fingerprint:           (vs) "/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/debug/.fingerprint/light-ring-firmware-d7c874c9a92482a4/dep-bin-light-ring-firmware"
+   0.082721525s  INFO prepare_target{force=false package_id=light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware) target="light-ring-firmware"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1779926211, nanos: 353722641 } < FileTime { seconds: 1779926224, nanos: 802208018 }
+   0.082841654s  INFO prepare_target{force=false package_id=light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware) target="light-ring-firmware"}: cargo::core::compiler::fingerprint: fingerprint dirty for light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware)/Check { test: false }/TargetInner { name: "light-ring-firmware", doc: true, ..: with_path("/home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/main.rs", Edition2021) }
+   0.082853766s  INFO prepare_target{force=false package_id=light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware) target="light-ring-firmware"}: cargo::core::compiler::fingerprint:     dirty: UnitDependencyInfoChanged { old_name: "build_script_build", old_fingerprint: 17063187831923157892, new_name: "build_script_build", new_fingerprint: 1788174040100162967 }
+   0.087412749s  INFO prepare_target{force=false package_id=light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware) target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint dirty for light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware)/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "/home/ente/src/3nt3/coffee-scale/light-ring-firmware/build.rs", Edition2021) }
+   0.087422567s  INFO prepare_target{force=false package_id=light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware) target="build-script-build"}: cargo::core::compiler::fingerprint:     dirty: PrecalculatedComponentsChanged { old: "1779926211.041732631s (src/main.rs)", new: "1779926224.802208018s (src/main.rs)" }
+   0.087590293s  INFO prepare_target{force=false package_id=light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware) target="light-ring-firmware"}: cargo::core::compiler::fingerprint: fingerprint error for light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware)/Check { test: true }/TargetInner { name: "light-ring-firmware", doc: true, ..: with_path("/home/ente/src/3nt3/coffee-scale/light-ring-firmware/src/main.rs", Edition2021) }
+   0.087595563s  INFO prepare_target{force=false package_id=light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware) target="light-ring-firmware"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/debug/.fingerprint/light-ring-firmware-f6bae0df80cb0c77/test-bin-light-ring-firmware`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: <&dyn core::ops::function::Fn<(), Output = i32> + core::marker::Sync + core::panic::unwind_safe::RefUnwindSafe as core::ops::function::FnOnce<()>>::call_once
+             at /rustc/0208ee09be465f69005a7a12c28d5eccac7d5f34/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call::<&dyn core::ops::function::Fn<(), Output = i32> + core::marker::Sync + core::panic::unwind_safe::RefUnwindSafe, i32>
+             at /rustc/0208ee09be465f69005a7a12c28d5eccac7d5f34/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind::<i32, &dyn core::ops::function::Fn<(), Output = i32> + core::marker::Sync + core::panic::unwind_safe::RefUnwindSafe>
+             at /rustc/0208ee09be465f69005a7a12c28d5eccac7d5f34/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind::<&dyn core::ops::function::Fn<(), Output = i32> + core::marker::Sync + core::panic::unwind_safe::RefUnwindSafe, i32>
+             at /rustc/0208ee09be465f69005a7a12c28d5eccac7d5f34/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{closure#0}
+             at /rustc/0208ee09be465f69005a7a12c28d5eccac7d5f34/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call::<std::rt::lang_start_internal::{closure#0}, isize>
+             at /rustc/0208ee09be465f69005a7a12c28d5eccac7d5f34/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind::<isize, std::rt::lang_start_internal::{closure#0}>
+             at /rustc/0208ee09be465f69005a7a12c28d5eccac7d5f34/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind::<std::rt::lang_start_internal::{closure#0}, isize>
+             at /rustc/0208ee09be465f69005a7a12c28d5eccac7d5f34/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/0208ee09be465f69005a7a12c28d5eccac7d5f34/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   Compiling light-ring-firmware v0.1.0 (/home/ente/src/3nt3/coffee-scale/light-ring-firmware)
+error: could not compile `light-ring-firmware` (bin "light-ring-firmware" test) due to 1 previous error; 3 warnings emitted

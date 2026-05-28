@@ -1,0 +1,9 @@
+cargo:rustc-link-search=/home/ente/src/3nt3/coffee-scale/light-ring-firmware/target/riscv32ec-unknown-none-elf/debug/build/qingke-rt-8b17abbc69213cdc/out
+cargo:rerun-if-changed=link-highcode.x
+cargo:rerun-if-changed=link-no-highcode.x
+cargo:rerun-if-changed=build.rs
+cargo::rustc-check-cfg=cfg(riscvf)
+cargo::rustc-check-cfg=cfg(riscvd)
+cargo:rustc-cfg=riscv
+cargo:rustc-cfg=riscve
+cargo:rustc-cfg=riscvc
